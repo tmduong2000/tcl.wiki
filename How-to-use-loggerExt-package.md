@@ -2,14 +2,15 @@
 
 2) place snippet code before using configureLogger api in your Tcl script
 
-> package require Tcl
-> package require logger
+<pre>
+package require Tcl
+package require logger
 
-> lappend ::auto_path .
-> package require loggerExt
-> namespace import ::loggerExt::*
+lappend ::auto_path .
+package require loggerExt
+namespace import ::loggerExt::*
 
-> # -----------------
-> # your script here
-
+# -----------------
+# your script here
+</pre>
 .
